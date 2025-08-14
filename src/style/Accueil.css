@@ -1,0 +1,154 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+header {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+header span {
+  color: #4caf50;
+}
+
+/* SECTION PRINCIPALE */
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%;
+  min-height: 500px;
+}
+
+.section .left,
+.section .right {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.section .left {
+  background-color: #fff;
+  flex-direction: column;
+  text-align: center;
+}
+
+.section .left h2 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section .left p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.section .right {
+  background: url("image/todo.jpg") center/cover no-repeat;
+}
+
+/* BOUTON CTA */
+.button {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  padding: 14px 30px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #43a047, #1b5e20);
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* FOOTER */
+footer {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer nav a,
+footer .socials a {
+  margin: 0 10px;
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer nav a:hover,
+footer .socials a:hover {
+  color: #4caf50;
+}
+
+/* ANIMATIONS */
+.section .left {
+  animation: fadeInLeft 0.6s ease-in-out;
+}
+.section .right {
+  animation: fadeInRight 0.6s ease-in-out;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .section {
+    flex-direction: column;
+  }
+
+  .section .left,
+  .section .right {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .button {
+    width: 100%;
+    max-width: 250px;
+  }
+}
